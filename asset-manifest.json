@@ -1,0 +1,1431 @@
+{
+  "baseline": {
+    "data_sha256": "6e83bdff6888975bbe2a3b7ad55239e9a41793291d6ce40f38b7f90fe06cd2f0",
+    "data_version": 50,
+    "local_revision": 8,
+    "revision_sha256": "f55ca9c5ec66d1e1efcfc080d5f57228cd6086acd89168240410d6ebc9cc9be3"
+  },
+  "coverage": {
+    "published_assets": 153,
+    "referenced_assets": 84,
+    "referenced_paths": [
+      "images/105418368_1510579202457512_85905419722283172_n.jpg",
+      "images/1851036.png",
+      "images/1960851.png",
+      "images/687113.png",
+      "images/819590.png",
+      "images/London-Blitz-L.png",
+      "images/NFL-Player.png",
+      "images/am-bg1.jpg",
+      "images/background_03_01.jpg",
+      "images/background_03_02.jpg",
+      "images/ballpng.png",
+      "images/black_bottom_wave_02.png",
+      "images/clone-mirror/saint-die-volley.eu/Julie4-752x1024.jpg",
+      "images/clone-mirror/saint-die-volley.eu/LOGO_CLUB_QUADRI-01-1-2.png",
+      "images/clone-mirror/saint-die-volley.eu/LOUVES-180-1-scaled-e1759588300185-794x1024.jpg",
+      "images/clone-mirror/saint-die-volley.eu/LOUVES-419-768x512.jpg",
+      "images/clone-mirror/saint-die-volley.eu/LOUVES-43-scaled-e1759587863140-768x864.jpg",
+      "images/clone-mirror/saint-die-volley.eu/Tribune-768x512.jpg",
+      "images/clone-mirror/saint-die-volley.eu/VOLSTAR_LOGOTYPE_SAFORELLE_VOLSTAR_VERTICAL_RVB.png",
+      "images/clone-mirror/saint-die-volley.eu/banniere-lnvtv-2-20260904135323_20261008135811.png",
+      "images/clone-mirror/saint-die-volley.eu/bonnet.jpg",
+      "images/clone-mirror/saint-die-volley.eu/d1-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/d2-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/d3-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/decapsuleur-porte-cles-rouge-300x300.jpg",
+      "images/clone-mirror/saint-die-volley.eu/echarpe-768x273.jpg",
+      "images/clone-mirror/saint-die-volley.eu/equipe-off-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/photo-officielle-St_Die-768x512.jpg",
+      "images/clone-mirror/saint-die-volley.eu/pins-768x408.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s1-1-1024x768.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s1-1-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s2-1-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s2-1.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s3-1-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s4-1-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s5-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/s6-1-768x576.jpg",
+      "images/clone-mirror/saint-die-volley.eu/tenueClub-1-Sac-e1759588583535-777x1024.jpeg",
+      "images/clone-mirror/saint-die-volley.eu/tenueClub-2-veste-e1759588524536-774x1024.jpeg",
+      "images/clone-mirror/saint-die-volley.eu/totebag-e1757340507243.jpg",
+      "images/clone-mirror/saint-die-volley.eu/tshirt.jpg",
+      "images/clone-mirror/thomasdevardphotographie.fr/LOUVES9-4.jpg",
+      "images/clone-placeholder.svg",
+      "images/dat-bg.png",
+      "images/dot.png",
+      "images/floating_image_05-blu.png",
+      "images/h1-rev-img-2.png",
+      "images/lnv/cannes-volley-rcc-3-1_20260903153813.png",
+      "images/lnv/chamalieres_20241017074959.png",
+      "images/lnv/e-uvreux_20251008180242.png",
+      "images/lnv/france-avenir_20241017074801.png",
+      "images/lnv/logo-beziers-500_356235608.png",
+      "images/lnv/logo-bmv-burdis_20260807171031.jpg",
+      "images/lnv/logo-virtus-le-cannet_20260825092254.png",
+      "images/lnv/mulhouse_1862103429.png",
+      "images/lnv/neptunes-nantes-1220158981_20240920101654.png",
+      "images/lnv/paris-saint-cloud-254342885_20240920101555.png",
+      "images/lnv/saint-die-des-vosges_20250812133058.png",
+      "images/lnv/site-logo.png",
+      "images/lnv/tfoc-500px_504580908.png",
+      "images/lnv/vandoeuvre-nancy_20251010120431.png",
+      "images/logo.png",
+      "images/next_match_2026_27_bw.jpg",
+      "images/partnersBall.png",
+      "images/red_bottom_wave_01.png",
+      "images/remote/r01.jpg",
+      "images/remote/r02.png",
+      "images/remote/r03.png",
+      "images/remote/r04.png",
+      "images/remote/r05.png",
+      "images/remote/r06.png",
+      "images/remote/r07.jpg",
+      "images/remote/r08.png",
+      "images/remote/r09.png",
+      "images/remote/r10.png",
+      "images/remote/r11.png",
+      "images/remote/r12.png",
+      "images/remote/r13.png",
+      "images/remote/r14.png",
+      "images/remote/s1-1-1024x768.jpg",
+      "images/remote/s2-1.jpg",
+      "images/vendored/site-logo-lnv.png",
+      "images/white_bottom_wave_01.png",
+      "images/white_top_wave_01.png"
+    ],
+    "referenced_visual_assets": [],
+    "unused_assets": 69,
+    "unused_paths": [
+      "images/1960851.avif",
+      "images/2832495.png",
+      "images/747376.png",
+      "images/Capture d’écran 2025-02-27 à 12.39.30.png",
+      "images/abou-img1.jpg",
+      "images/abou-img1.png",
+      "images/american-football-flag-american-flag-stars-and-stripes-163356 (1).jpeg",
+      "images/american-football-flag-american-flag-stars-and-stripes-163356.jpeg",
+      "images/american-football-football-match-sport-team-163449.jpeg",
+      "images/balls.jpg",
+      "images/balls.png",
+      "images/banner1.jpg",
+      "images/banner2.jpg",
+      "images/banner3.jpg",
+      "images/black_bottom_wave_02-reg.png",
+      "images/botsman1.png",
+      "images/boutique1.png",
+      "images/boutique2.png",
+      "images/boutique3.png",
+      "images/boutique4.png",
+      "images/boutique5.png",
+      "images/brand_food2.jpg",
+      "images/club1.png",
+      "images/club3.png",
+      "images/default_live.jpg",
+      "images/football-american-football-quarterback-runner-163439.jpeg",
+      "images/football_boots_PNG37.png",
+      "images/gallerie1.png",
+      "images/gallerie2.png",
+      "images/gallerie3.png",
+      "images/gallerie4.png",
+      "images/gallerie5.png",
+      "images/gallerie6.png",
+      "images/gallerie7.png",
+      "images/gallerie8.png",
+      "images/gold_1.png",
+      "images/gray_bottom_wave_01.png",
+      "images/h1-img-7.png",
+      "images/helmate.png",
+      "images/inst_1.png",
+      "images/inst_2.png",
+      "images/inst_3.png",
+      "images/inst_4.png",
+      "images/inst_5.png",
+      "images/inst_6.png",
+      "images/istockphoto-186546636-612x612.jpg",
+      "images/logo-3-1.png",
+      "images/logow.png",
+      "images/matchs_photo.jpg",
+      "images/new_banner.jpg",
+      "images/next_match.jpg",
+      "images/pexels-photo-1490973.webp",
+      "images/shop1.png",
+      "images/sponsor1.png",
+      "images/sponsor2.png",
+      "images/sponsor3.png",
+      "images/sponsor4.png",
+      "images/stockvault-baseball111935.jpg",
+      "images/team01.jpeg",
+      "images/team01.jpg",
+      "images/team02.jpeg",
+      "images/team03.jpeg",
+      "images/team04.jpeg",
+      "images/team05.jpeg",
+      "images/teams-1-copyright-400x400.webp",
+      "images/teams-3-copyright-400x400.webp",
+      "images/vector-single-black-pencil-sketch-volleyball-ball-111041125.png",
+      "images/volleyball-coach-sketch-drawing-svg-png-dxf-eps-jpeg-chameleon-cuttables-llc-958.png",
+      "images/watson-boas_orig.jpg"
+    ]
+  },
+  "files": [
+    {
+      "bytes": 115,
+      "kind": "metadata",
+      "mime": "text/markdown; charset=utf-8",
+      "path": "README.md",
+      "referenced": true,
+      "sha256": "bf39dcdff6a847438b1fe9caa888b2675b617db8395e9c5bd82304bffa8c9b84"
+    },
+    {
+      "bytes": 3329598,
+      "kind": "data",
+      "mime": "application/json; charset=utf-8",
+      "path": "VLData.json",
+      "referenced": true,
+      "sha256": "6e83bdff6888975bbe2a3b7ad55239e9a41793291d6ce40f38b7f90fe06cd2f0"
+    },
+    {
+      "bytes": 15,
+      "kind": "data",
+      "mime": "application/json; charset=utf-8",
+      "path": "VLVersion.json",
+      "referenced": true,
+      "sha256": "15ee1bff04b155f313e09f0018b503869de837d2e537cbfed56023ce693a7322"
+    },
+    {
+      "bytes": 300,
+      "kind": "metadata",
+      "mime": "application/octet-stream",
+      "path": "_headers",
+      "referenced": true,
+      "sha256": "025828bd7ed956b41037a4a18b246acb5be40eaf22efe1fba7d973d7e6261eff"
+    },
+    {
+      "bytes": 34360,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/105418368_1510579202457512_85905419722283172_n.jpg",
+      "referenced": true,
+      "sha256": "46d3a58a037fe3b117d7944b6963560fab04fe7b0530e28278dd61b660b600c3"
+    },
+    {
+      "bytes": 36734,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/1851036.png",
+      "referenced": true,
+      "sha256": "832a316e340bece22707757b3449c3d7e4d3cbe004b457f3292fa8148180509b"
+    },
+    {
+      "bytes": 5286,
+      "kind": "asset",
+      "mime": "image/avif",
+      "path": "images/1960851.avif",
+      "referenced": false,
+      "sha256": "e111c790c936763d2cd992f0d7d6ecfd5bdde8407b94c8919e3e88e0ccf39660"
+    },
+    {
+      "bytes": 114768,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/1960851.png",
+      "referenced": true,
+      "sha256": "4a94592eb616fa2e61df506d9dcab953f8fa3f43c1be6e2a427d4b6c5d25a90d"
+    },
+    {
+      "bytes": 11036,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/2832495.png",
+      "referenced": false,
+      "sha256": "26f6b9ce528afde2bdfc8b214a0f6134cf34d4ae1c928bdade34e17d83770342"
+    },
+    {
+      "bytes": 54368,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/687113.png",
+      "referenced": true,
+      "sha256": "a64eb24926ef00dcfb3e6ec36fa91e4c378aeacc3c06db697889bd8676169e91"
+    },
+    {
+      "bytes": 16137,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/747376.png",
+      "referenced": false,
+      "sha256": "efd8f1930970f1ed1f47ee5449dbd65f932ebab248a80b1bfad8e51210da231e"
+    },
+    {
+      "bytes": 18203,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/819590.png",
+      "referenced": true,
+      "sha256": "87b0d3dfab814ca7349dd98f84fdb50ffbd71a79d4a68a92d2254e395a6a52d3"
+    },
+    {
+      "bytes": 147631,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/Capture d’écran 2025-02-27 à 12.39.30.png",
+      "referenced": false,
+      "sha256": "9ca4d0ef28207edefdf7e3be09942872a34d138ea6b2e73d251b05d6777810ed"
+    },
+    {
+      "bytes": 132203,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/London-Blitz-L.png",
+      "referenced": true,
+      "sha256": "8d437facbbaf0d93ee9e25942fec2dca823cd8aaf2e78e6db14bb5750da346b1"
+    },
+    {
+      "bytes": 205439,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/NFL-Player.png",
+      "referenced": true,
+      "sha256": "cebf33f4925fea43bb14f46b0602acabded0fba0ebf9f300ee7ae6d88a964371"
+    },
+    {
+      "bytes": 1207533,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/abou-img1.jpg",
+      "referenced": false,
+      "sha256": "6898cf81c30c3d83e2895bb05187ad0c508d88c376fe4e1aa0b71053a7a996d9"
+    },
+    {
+      "bytes": 5589654,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/abou-img1.png",
+      "referenced": false,
+      "sha256": "5f0401ac08e8a764b1cb5309ed1c891d1fdddffbe0ef471eb5d171ed1e441ec8"
+    },
+    {
+      "bytes": 332549,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/am-bg1.jpg",
+      "referenced": true,
+      "sha256": "f07c7d684353a29da8f9a2af5d375a9ca9768b0e3d84a84a03f4b21b80169d62"
+    },
+    {
+      "bytes": 63421,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/american-football-flag-american-flag-stars-and-stripes-163356 (1).jpeg",
+      "referenced": false,
+      "sha256": "936e7073059cb49acec432901913e616fcd67da4f040c2de8d5308778cc389e7"
+    },
+    {
+      "bytes": 63421,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/american-football-flag-american-flag-stars-and-stripes-163356.jpeg",
+      "referenced": false,
+      "sha256": "936e7073059cb49acec432901913e616fcd67da4f040c2de8d5308778cc389e7"
+    },
+    {
+      "bytes": 119326,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/american-football-football-match-sport-team-163449.jpeg",
+      "referenced": false,
+      "sha256": "6d006ca5f78da62894c6553b155bdf3738fd297676ec6b16d5cd2d61c6619185"
+    },
+    {
+      "bytes": 25439,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/background_03_01.jpg",
+      "referenced": true,
+      "sha256": "f2a7964eb6eb7d45046ab5186af1175ab8e50e2a8250905a652e9c94d384ecc9"
+    },
+    {
+      "bytes": 27125,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/background_03_02.jpg",
+      "referenced": true,
+      "sha256": "ebde2f696a905d31ca12bf723b7adc107d21d2275dfdc5238ca16fce9ee8c6cd"
+    },
+    {
+      "bytes": 39922,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/ballpng.png",
+      "referenced": true,
+      "sha256": "12e777cf3a6ed79a88e66aaeb98b6a51e5b09aed5bd65333f96ad7845070b52a"
+    },
+    {
+      "bytes": 95939,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/balls.jpg",
+      "referenced": false,
+      "sha256": "fc27d5ea9d14f8ebb3e3ebaa83753536e9437175051683e19fcd646ab467a3ce"
+    },
+    {
+      "bytes": 176340,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/balls.png",
+      "referenced": false,
+      "sha256": "ce4aed8afdfe902ad1667779810dcbec6e0322b6ccb1f16dd33346e97b2d0fc3"
+    },
+    {
+      "bytes": 614753,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/banner1.jpg",
+      "referenced": false,
+      "sha256": "b8f6b60f4d1f06541cf880ae8fbe51e1f0353ea2b33712814d6d1413ae8ce526"
+    },
+    {
+      "bytes": 579524,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/banner2.jpg",
+      "referenced": false,
+      "sha256": "87b6da7704e86875ac0452642906a81c6e596dff6e8089838a0fcdab4fcb1a0d"
+    },
+    {
+      "bytes": 824327,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/banner3.jpg",
+      "referenced": false,
+      "sha256": "1d89a614ca88219a744b46764778f02dce57854d4b354e20ecca77aab6074085"
+    },
+    {
+      "bytes": 47651,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/black_bottom_wave_02-reg.png",
+      "referenced": false,
+      "sha256": "5e009b5600d6160cc5f297c81e8363b24f8c5aa312b951a1fb38e5b0a243553b"
+    },
+    {
+      "bytes": 47801,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/black_bottom_wave_02.png",
+      "referenced": true,
+      "sha256": "5addb233668b29f4aaa9fce76d9f640105d82b019a3bdfbba0d973e4f1c3e721"
+    },
+    {
+      "bytes": 1166010,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/botsman1.png",
+      "referenced": false,
+      "sha256": "e5918ce8d8834e3d76f43185e8c0cbdc184d173a8f7cc0d73e4461cdc61d4461"
+    },
+    {
+      "bytes": 119568,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/boutique1.png",
+      "referenced": false,
+      "sha256": "bbeeecd9a4215141786be95a9e8112bb350230570f91fe614e64af167c0a79aa"
+    },
+    {
+      "bytes": 73315,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/boutique2.png",
+      "referenced": false,
+      "sha256": "a50bcc1488a57ad1f466772e63c7c1c382a3adbea2af96a78c02d101d5290ede"
+    },
+    {
+      "bytes": 162047,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/boutique3.png",
+      "referenced": false,
+      "sha256": "91ffa3ddfe8ecf6a5d20ef2be25425035af5a5d60014180fcd84d101f9172113"
+    },
+    {
+      "bytes": 77167,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/boutique4.png",
+      "referenced": false,
+      "sha256": "5b840797a8bb2740fd61405976448bae5a5f2264641b675a9f2bd325d6f2d0d2"
+    },
+    {
+      "bytes": 193917,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/boutique5.png",
+      "referenced": false,
+      "sha256": "6ee0b9a2399752b60ed5656da25ea35c79e11f839a5d9995f333564afaab4506"
+    },
+    {
+      "bytes": 27004,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/brand_food2.jpg",
+      "referenced": false,
+      "sha256": "6672cdd45eaa1a87579b6df5d4dbc5fb8af037610921874970b564d22fc69544"
+    },
+    {
+      "bytes": 75254,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/Julie4-752x1024.jpg",
+      "referenced": true,
+      "sha256": "cc9f5a7152bad4b7b1e42160f27f9a9b356b3d917cbfb0691519b78218f1435e"
+    },
+    {
+      "bytes": 74256,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/clone-mirror/saint-die-volley.eu/LOGO_CLUB_QUADRI-01-1-2.png",
+      "referenced": true,
+      "sha256": "eab0aef718f409932299e00c238fa379f3c4fc6b28f6efc6389c274ed3d1a854"
+    },
+    {
+      "bytes": 58859,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/LOUVES-180-1-scaled-e1759588300185-794x1024.jpg",
+      "referenced": true,
+      "sha256": "0bfdd9eebe3868ffdbc53c8eddf4e87cf075b0529d48bfb44d6401dfc8637d16"
+    },
+    {
+      "bytes": 75788,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/LOUVES-419-768x512.jpg",
+      "referenced": true,
+      "sha256": "66ca1ef9887878b08e4402790ea4b2b0ee54d2797c35567603e34ba340d3ad0f"
+    },
+    {
+      "bytes": 51658,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/LOUVES-43-scaled-e1759587863140-768x864.jpg",
+      "referenced": true,
+      "sha256": "cc772c60ba5d604ec4b5dcf677adf2baa510ca43033dc833883b73172b2d9148"
+    },
+    {
+      "bytes": 90730,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/Tribune-768x512.jpg",
+      "referenced": true,
+      "sha256": "66fcfad1337ba160b22dbcf87a0d645492bba8b16020652068e32c4970e1c560"
+    },
+    {
+      "bytes": 90934,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/clone-mirror/saint-die-volley.eu/VOLSTAR_LOGOTYPE_SAFORELLE_VOLSTAR_VERTICAL_RVB.png",
+      "referenced": true,
+      "sha256": "239f6937a7a678fe8bd8c0091c50d12d4bd1614df3fdaa6fe6ea04e8e6e346e1"
+    },
+    {
+      "bytes": 1155458,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/clone-mirror/saint-die-volley.eu/banniere-lnvtv-2-20260904135323_20261008135811.png",
+      "referenced": true,
+      "sha256": "fb6e92bd0ddc0834c77df0df20f7dc60a76d1cabaaf0258624bc11c5e64c294a"
+    },
+    {
+      "bytes": 212089,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/bonnet.jpg",
+      "referenced": true,
+      "sha256": "961c84aa1414e8f9b4762aae86c65abbad880b84f35061ad20381eba48927745"
+    },
+    {
+      "bytes": 103964,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/d1-768x576.jpg",
+      "referenced": true,
+      "sha256": "ef088a4db7ee4b12f1090303239588f547e14203cc70c46389deadded7513514"
+    },
+    {
+      "bytes": 111244,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/d2-768x576.jpg",
+      "referenced": true,
+      "sha256": "dd7b812ad8c090207a03eb2f3eef6aa0db60f765dd0c66d3bf5970802f062803"
+    },
+    {
+      "bytes": 98251,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/d3-768x576.jpg",
+      "referenced": true,
+      "sha256": "a6003bf0cbb89509413e1006f62483a6fa5e88d86941419b8170b30eb7591283"
+    },
+    {
+      "bytes": 11503,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/decapsuleur-porte-cles-rouge-300x300.jpg",
+      "referenced": true,
+      "sha256": "ceb2c9eb79a5bdf4eb0bf9dc10916781f0e97d86a4116909e4d3750f4e40b4ea"
+    },
+    {
+      "bytes": 43112,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/echarpe-768x273.jpg",
+      "referenced": true,
+      "sha256": "350a6025b22be2a46e4b8fe7cde0e02924c8e7e5c7c39afed85b85d5f088f0cc"
+    },
+    {
+      "bytes": 105710,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/equipe-off-768x576.jpg",
+      "referenced": true,
+      "sha256": "c0b9f8f33cba961d97cb2ef3a7585cd1ca926e373e9ec36d354edc6f20a4e41e"
+    },
+    {
+      "bytes": 101816,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/photo-officielle-St_Die-768x512.jpg",
+      "referenced": true,
+      "sha256": "7de15a62a559594fafcf564d9aa83494368f7167d4e12f98118d4692a412f033"
+    },
+    {
+      "bytes": 22025,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/pins-768x408.jpg",
+      "referenced": true,
+      "sha256": "2941f708c101e3bc53d3fdd02e438113bcd5a79e21b1f81a814cbf180c62140e"
+    },
+    {
+      "bytes": 218160,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s1-1-1024x768.jpg",
+      "referenced": true,
+      "sha256": "c95ad949339f8b2b3326afc8125ababc69d0f7214272c8e95743fc70bbb5dc53"
+    },
+    {
+      "bytes": 137357,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s1-1-768x576.jpg",
+      "referenced": true,
+      "sha256": "0475c3d872ed39891ac303e0cac9b236fb77386623b2eb2da7002659a4f76d9f"
+    },
+    {
+      "bytes": 105117,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s2-1-768x576.jpg",
+      "referenced": true,
+      "sha256": "51823e641c936bcee7993d5d4f673c805953a23fde1b5a3f4de37be4492e6626"
+    },
+    {
+      "bytes": 2651664,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s2-1.jpg",
+      "referenced": true,
+      "sha256": "8472a553aabd4e699440a6b2139e61222418a207f4ccb724bd6b129b4588f3f5"
+    },
+    {
+      "bytes": 108979,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s3-1-768x576.jpg",
+      "referenced": true,
+      "sha256": "d6354c4e590d78f731354758ddbeed3ae7d5ff47764065b9d483afa44a8b5997"
+    },
+    {
+      "bytes": 100455,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s4-1-768x576.jpg",
+      "referenced": true,
+      "sha256": "6dbfa58d5af388df503cbfda57d451a933ea71ef71f0502bc0559568a1651a47"
+    },
+    {
+      "bytes": 112311,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s5-768x576.jpg",
+      "referenced": true,
+      "sha256": "d8e6551ddd4d8fd7491956ce123d9c48684f25403fd76e47ea0394252a39abbe"
+    },
+    {
+      "bytes": 90979,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/s6-1-768x576.jpg",
+      "referenced": true,
+      "sha256": "3100d463b3eb1a514bda4999810ec806f70b36cb4b79fcd0e23e9548eb266ff0"
+    },
+    {
+      "bytes": 55546,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/tenueClub-1-Sac-e1759588583535-777x1024.jpeg",
+      "referenced": true,
+      "sha256": "60326fcf1a4526741b779896635b5cd3ff788e8c8442393db90daaad0d8873d6"
+    },
+    {
+      "bytes": 43753,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/tenueClub-2-veste-e1759588524536-774x1024.jpeg",
+      "referenced": true,
+      "sha256": "d23d949cf1aaa3d313ce570033569bdfec2e0296a47de305092b2e22bbd76996"
+    },
+    {
+      "bytes": 60996,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/totebag-e1757340507243.jpg",
+      "referenced": true,
+      "sha256": "40c83bfdcba795dad283ff011775d5f8ab70ac33c2a569461d386bc31050cc81"
+    },
+    {
+      "bytes": 35087,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/saint-die-volley.eu/tshirt.jpg",
+      "referenced": true,
+      "sha256": "63c4ad63e10c03a0af4c072bc0812f77c384d271ecdf1927a7ad827237d63554"
+    },
+    {
+      "bytes": 237873,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/clone-mirror/thomasdevardphotographie.fr/LOUVES9-4.jpg",
+      "referenced": true,
+      "sha256": "d3d1a0317c1eaecd4998549c8fcd558208d3988fcee5b76b76159f1dedaab2f5"
+    },
+    {
+      "bytes": 577,
+      "kind": "asset",
+      "mime": "image/svg+xml",
+      "path": "images/clone-placeholder.svg",
+      "referenced": true,
+      "sha256": "f3854573906e0337b8567b6296e46ca35af06132eb5b7e54d3125ce946c8a9ad"
+    },
+    {
+      "bytes": 64276,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/club1.png",
+      "referenced": false,
+      "sha256": "bf8709dba4980a25ac26baeb6d3b858b04fb601c82c5795e2e5d9de978a0418d"
+    },
+    {
+      "bytes": 167158,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/club3.png",
+      "referenced": false,
+      "sha256": "288ad2a016c5dfc5ae223385524a861e11aea72e6abfde6027a4268242916b6f"
+    },
+    {
+      "bytes": 3269,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/dat-bg.png",
+      "referenced": true,
+      "sha256": "f423a6a88f023d8c1e09adf6504e03ddb83a651ea6628449cfd07ecdffab875a"
+    },
+    {
+      "bytes": 53228,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/default_live.jpg",
+      "referenced": false,
+      "sha256": "535cf9d914471c4896e84a2b8771372be99918b542f979e14da0e5eb961a76c2"
+    },
+    {
+      "bytes": 1084,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/dot.png",
+      "referenced": true,
+      "sha256": "5fe66fefd34233c25ab4c4c9accdbc9954a17e81bba0c49470193c1a1e31204c"
+    },
+    {
+      "bytes": 6740,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/floating_image_05-blu.png",
+      "referenced": true,
+      "sha256": "0aff4c8fce8ae5365115e69414f7ecc4498cf0c8a3a1eda1bc73d0dcb227aa02"
+    },
+    {
+      "bytes": 900812,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/football-american-football-quarterback-runner-163439.jpeg",
+      "referenced": false,
+      "sha256": "531fa4d5b8fa0ac1e83837637f00d25907bddb74f108ddc0538d518dca052e78"
+    },
+    {
+      "bytes": 333487,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/football_boots_PNG37.png",
+      "referenced": false,
+      "sha256": "e7f4ee5dba69bdfa2a9dde34d8b736b389667260bf371f37dee6701b9aba630b"
+    },
+    {
+      "bytes": 5507991,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie1.png",
+      "referenced": false,
+      "sha256": "3c4dafa10e9624257166cb9d673cbbf9821270f1f3a338b7df48f3ef0ff5b933"
+    },
+    {
+      "bytes": 5241397,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie2.png",
+      "referenced": false,
+      "sha256": "249c8684fdde36609e358c30abb4e750f49bf39ac08307fb8801ce418e6c8e37"
+    },
+    {
+      "bytes": 4645568,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie3.png",
+      "referenced": false,
+      "sha256": "882d6553b9e68a8d92c479fe1c53876a2233badb71d3a92f4e0265defd0da4d7"
+    },
+    {
+      "bytes": 4779225,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie4.png",
+      "referenced": false,
+      "sha256": "5e80b1c4c73e1bf1b0147017325e97c1ea988cce26069d44a4a69eda8e639fa6"
+    },
+    {
+      "bytes": 3578785,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie5.png",
+      "referenced": false,
+      "sha256": "bde9e7c4c4f9d4d19328ece8b0a3dae94829b06b2cf2e9cd24a83024b5d7aa17"
+    },
+    {
+      "bytes": 1834711,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie6.png",
+      "referenced": false,
+      "sha256": "daff7111f5691aa634211e7999511a8a50811ff15abe8865ec3380ef54ef9b56"
+    },
+    {
+      "bytes": 3877944,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie7.png",
+      "referenced": false,
+      "sha256": "5a4f377ad28b8be21c45c79d6d3a838be93255536202c55254bf83051efbb4ad"
+    },
+    {
+      "bytes": 4779856,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gallerie8.png",
+      "referenced": false,
+      "sha256": "ea6093fd04d32c017eb41043b0bc2a6f7ba19e9f5913868879c5cc9c98e703a1"
+    },
+    {
+      "bytes": 123974,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gold_1.png",
+      "referenced": false,
+      "sha256": "46239b83914488a207de5cc53aa3d645733c4829e629d5601736725f51c1e303"
+    },
+    {
+      "bytes": 103718,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/gray_bottom_wave_01.png",
+      "referenced": false,
+      "sha256": "9e678f8c2f06039f315e3cda843fe36aedbe833e967b3693b5137b31b76f55e7"
+    },
+    {
+      "bytes": 403890,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/h1-img-7.png",
+      "referenced": false,
+      "sha256": "5153684662a1d98da1cc10695ee4aa7f664d26be48d1be9f05c190e6a569792c"
+    },
+    {
+      "bytes": 257735,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/h1-rev-img-2.png",
+      "referenced": true,
+      "sha256": "ed240299da5dde2c859c10e73b8bd67f97656cd59e32d05b2611c3e9133a7f5b"
+    },
+    {
+      "bytes": 42882,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/helmate.png",
+      "referenced": false,
+      "sha256": "4b8d307e5a7ab4057c66fd1dba18a61f74557e220f8ee676d9f35f9b66ec8cb4"
+    },
+    {
+      "bytes": 340717,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/inst_1.png",
+      "referenced": false,
+      "sha256": "d44510b3f7b16dab81d82f73a5f0bf1bc0cf69393072d5570ab5d2083b1bb2b2"
+    },
+    {
+      "bytes": 340717,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/inst_2.png",
+      "referenced": false,
+      "sha256": "d44510b3f7b16dab81d82f73a5f0bf1bc0cf69393072d5570ab5d2083b1bb2b2"
+    },
+    {
+      "bytes": 340717,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/inst_3.png",
+      "referenced": false,
+      "sha256": "d44510b3f7b16dab81d82f73a5f0bf1bc0cf69393072d5570ab5d2083b1bb2b2"
+    },
+    {
+      "bytes": 340717,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/inst_4.png",
+      "referenced": false,
+      "sha256": "d44510b3f7b16dab81d82f73a5f0bf1bc0cf69393072d5570ab5d2083b1bb2b2"
+    },
+    {
+      "bytes": 340717,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/inst_5.png",
+      "referenced": false,
+      "sha256": "d44510b3f7b16dab81d82f73a5f0bf1bc0cf69393072d5570ab5d2083b1bb2b2"
+    },
+    {
+      "bytes": 340717,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/inst_6.png",
+      "referenced": false,
+      "sha256": "d44510b3f7b16dab81d82f73a5f0bf1bc0cf69393072d5570ab5d2083b1bb2b2"
+    },
+    {
+      "bytes": 58729,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/istockphoto-186546636-612x612.jpg",
+      "referenced": false,
+      "sha256": "b2ffa6857607161e2255dc8ff60166b9c8299d29a00b797feba77ac2bc43e776"
+    },
+    {
+      "bytes": 29903,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/cannes-volley-rcc-3-1_20260903153813.png",
+      "referenced": true,
+      "sha256": "22b1c8c2e9c0ef3e971e101c5f39895b394e66d4190b86d86c3e849a1c90de17"
+    },
+    {
+      "bytes": 175297,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/chamalieres_20241017074959.png",
+      "referenced": true,
+      "sha256": "15d356f825cc4e67c7c67a1e18440308e78b24d965319e1794ee091f4b539e04"
+    },
+    {
+      "bytes": 177343,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/e-uvreux_20251008180242.png",
+      "referenced": true,
+      "sha256": "468f79bcf698ab10f2552afb181fb99d4430a71fddbaf63ed403ef8cfd0adfff"
+    },
+    {
+      "bytes": 71776,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/france-avenir_20241017074801.png",
+      "referenced": true,
+      "sha256": "e26bb78caa39db7e73b851adf5a51c85b9650f67cfa11598c90ea18b8cd77a3d"
+    },
+    {
+      "bytes": 96710,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/logo-beziers-500_356235608.png",
+      "referenced": true,
+      "sha256": "5a51d0102def517c4b6eb9e09e94d620d1ac27c5b4c0f2a893a63c648e70e9c4"
+    },
+    {
+      "bytes": 194845,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/lnv/logo-bmv-burdis_20260807171031.jpg",
+      "referenced": true,
+      "sha256": "bf955abffb122bb7a452703cf5ab93ed157675ba1422ca9e2ed131df645ead56"
+    },
+    {
+      "bytes": 748107,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/logo-virtus-le-cannet_20260825092254.png",
+      "referenced": true,
+      "sha256": "22a2fe178d82ea2b15d8102a553cd81e6eaf4615189110a68dae93288175a5ba"
+    },
+    {
+      "bytes": 46558,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/mulhouse_1862103429.png",
+      "referenced": true,
+      "sha256": "7f5b6919be1bbc765977dc8c6c75afd05fa3742a490e61741497fcefe72cbe62"
+    },
+    {
+      "bytes": 278144,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/neptunes-nantes-1220158981_20240920101654.png",
+      "referenced": true,
+      "sha256": "9d91a8664ec7f86b161a1e7e875ce8dc29d02cd5fcac298757fefe3ff18d2245"
+    },
+    {
+      "bytes": 66678,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/paris-saint-cloud-254342885_20240920101555.png",
+      "referenced": true,
+      "sha256": "6cce63d2152e94f2d1f382b12ba52a2b56e4d3a654a670edd7040829bd809db6"
+    },
+    {
+      "bytes": 306065,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/saint-die-des-vosges_20250812133058.png",
+      "referenced": true,
+      "sha256": "ad23f40c226c1241d93dd8dc223a4177c2671889d36070589510abdf0899161e"
+    },
+    {
+      "bytes": 4848,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/site-logo.png",
+      "referenced": true,
+      "sha256": "483e92ccce8153bd93a65e165dd908bdeab48ffb42ee8d6cfe210bb3a891f5ca"
+    },
+    {
+      "bytes": 32942,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/tfoc-500px_504580908.png",
+      "referenced": true,
+      "sha256": "76bca719c32a72c597457d2f49069ecbf8870a031ef5b2e3bbb2930f827e94a8"
+    },
+    {
+      "bytes": 295547,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/lnv/vandoeuvre-nancy_20251010120431.png",
+      "referenced": true,
+      "sha256": "f6d4356c9b75efd09ac3e45e89b991df6b7dd4267a11a040a2b9b6bde770dd0a"
+    },
+    {
+      "bytes": 178922,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/logo-3-1.png",
+      "referenced": false,
+      "sha256": "1b78c590857e2a6fc0bd640d44169a141a0219d7ef3cd9e3c8730389918c02ff"
+    },
+    {
+      "bytes": 84182,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/logo.png",
+      "referenced": true,
+      "sha256": "8ab1a1148a04e482da037c273cbc38996d937aa313b1c03250c50e441b7fc8da"
+    },
+    {
+      "bytes": 9359,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/logow.png",
+      "referenced": false,
+      "sha256": "55b026a6889ea136b0a3ace33258980f4be894058d10aff87db097504075e513"
+    },
+    {
+      "bytes": 614753,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/matchs_photo.jpg",
+      "referenced": false,
+      "sha256": "b8f6b60f4d1f06541cf880ae8fbe51e1f0353ea2b33712814d6d1413ae8ce526"
+    },
+    {
+      "bytes": 1107730,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/new_banner.jpg",
+      "referenced": false,
+      "sha256": "c54fdca9fcf0171be0cdc7b9a65eba31c18551c19f0390d801beb785c9b78059"
+    },
+    {
+      "bytes": 814105,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/next_match.jpg",
+      "referenced": false,
+      "sha256": "992a30d424ce61afc7ef9f2b72fa14ada618f19a9601ec49e613d9d68b55810b"
+    },
+    {
+      "bytes": 455872,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/next_match_2026_27_bw.jpg",
+      "referenced": true,
+      "sha256": "01a4524eca454f166bcc270d532ffdf6f5531675327c9e29af531369e2cc9a0f"
+    },
+    {
+      "bytes": 108627,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/partnersBall.png",
+      "referenced": true,
+      "sha256": "c3e774d7dbb82aab3a589ecf3da0a3a188c0a337a3b981f3f575460215e91b4f"
+    },
+    {
+      "bytes": 64728,
+      "kind": "asset",
+      "mime": "image/webp",
+      "path": "images/pexels-photo-1490973.webp",
+      "referenced": false,
+      "sha256": "1de2bb5b110fda0adb84a4197af440edbc7f9c92e00423e448af7799cc59fbca"
+    },
+    {
+      "bytes": 103794,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/red_bottom_wave_01.png",
+      "referenced": true,
+      "sha256": "9373373bc82986cd1627602a53ffc47a1d75d36e94e7efcbd62b8b0cf53c7bf0"
+    },
+    {
+      "bytes": 237873,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/remote/r01.jpg",
+      "referenced": true,
+      "sha256": "d3d1a0317c1eaecd4998549c8fcd558208d3988fcee5b76b76159f1dedaab2f5"
+    },
+    {
+      "bytes": 29903,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r02.png",
+      "referenced": true,
+      "sha256": "22b1c8c2e9c0ef3e971e101c5f39895b394e66d4190b86d86c3e849a1c90de17"
+    },
+    {
+      "bytes": 175297,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r03.png",
+      "referenced": true,
+      "sha256": "15d356f825cc4e67c7c67a1e18440308e78b24d965319e1794ee091f4b539e04"
+    },
+    {
+      "bytes": 177343,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r04.png",
+      "referenced": true,
+      "sha256": "468f79bcf698ab10f2552afb181fb99d4430a71fddbaf63ed403ef8cfd0adfff"
+    },
+    {
+      "bytes": 71776,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r05.png",
+      "referenced": true,
+      "sha256": "e26bb78caa39db7e73b851adf5a51c85b9650f67cfa11598c90ea18b8cd77a3d"
+    },
+    {
+      "bytes": 96710,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r06.png",
+      "referenced": true,
+      "sha256": "5a51d0102def517c4b6eb9e09e94d620d1ac27c5b4c0f2a893a63c648e70e9c4"
+    },
+    {
+      "bytes": 194845,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/remote/r07.jpg",
+      "referenced": true,
+      "sha256": "bf955abffb122bb7a452703cf5ab93ed157675ba1422ca9e2ed131df645ead56"
+    },
+    {
+      "bytes": 748107,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r08.png",
+      "referenced": true,
+      "sha256": "22a2fe178d82ea2b15d8102a553cd81e6eaf4615189110a68dae93288175a5ba"
+    },
+    {
+      "bytes": 46558,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r09.png",
+      "referenced": true,
+      "sha256": "7f5b6919be1bbc765977dc8c6c75afd05fa3742a490e61741497fcefe72cbe62"
+    },
+    {
+      "bytes": 278144,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r10.png",
+      "referenced": true,
+      "sha256": "9d91a8664ec7f86b161a1e7e875ce8dc29d02cd5fcac298757fefe3ff18d2245"
+    },
+    {
+      "bytes": 66678,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r11.png",
+      "referenced": true,
+      "sha256": "6cce63d2152e94f2d1f382b12ba52a2b56e4d3a654a670edd7040829bd809db6"
+    },
+    {
+      "bytes": 306065,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r12.png",
+      "referenced": true,
+      "sha256": "ad23f40c226c1241d93dd8dc223a4177c2671889d36070589510abdf0899161e"
+    },
+    {
+      "bytes": 32942,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r13.png",
+      "referenced": true,
+      "sha256": "76bca719c32a72c597457d2f49069ecbf8870a031ef5b2e3bbb2930f827e94a8"
+    },
+    {
+      "bytes": 295547,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/remote/r14.png",
+      "referenced": true,
+      "sha256": "f6d4356c9b75efd09ac3e45e89b991df6b7dd4267a11a040a2b9b6bde770dd0a"
+    },
+    {
+      "bytes": 218160,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/remote/s1-1-1024x768.jpg",
+      "referenced": true,
+      "sha256": "c95ad949339f8b2b3326afc8125ababc69d0f7214272c8e95743fc70bbb5dc53"
+    },
+    {
+      "bytes": 2651664,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/remote/s2-1.jpg",
+      "referenced": true,
+      "sha256": "8472a553aabd4e699440a6b2139e61222418a207f4ccb724bd6b129b4588f3f5"
+    },
+    {
+      "bytes": 140676,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/shop1.png",
+      "referenced": false,
+      "sha256": "260af6cd8de774b5ac816118f47fc21e70c1547611df3c6b5bcf16e8ae096b38"
+    },
+    {
+      "bytes": 120586,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/sponsor1.png",
+      "referenced": false,
+      "sha256": "723d4d44606981e40854383b76f66e2130e5fb4083f466991b020ca0bb4d71e7"
+    },
+    {
+      "bytes": 154569,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/sponsor2.png",
+      "referenced": false,
+      "sha256": "598ac1d6a927fa2e90269b0b6b41f80c6f4484e3014eda718fcac39d296fc23b"
+    },
+    {
+      "bytes": 110342,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/sponsor3.png",
+      "referenced": false,
+      "sha256": "b698dd2b7305a41b011761fb2ef35648699bc74eb85124484881eb192d02b52f"
+    },
+    {
+      "bytes": 108228,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/sponsor4.png",
+      "referenced": false,
+      "sha256": "fffa4d325b6b0a68808bb87f04109f980de6461f6b5ad52fb125b31932cae625"
+    },
+    {
+      "bytes": 1891121,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/stockvault-baseball111935.jpg",
+      "referenced": false,
+      "sha256": "2174ca7d387d9866b4e03804e72b5a4cfe0a35bd28bad8d1a28dc5ff91d20059"
+    },
+    {
+      "bytes": 23128,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/team01.jpeg",
+      "referenced": false,
+      "sha256": "cd1c4ff151cd7e8b1ee6f6170b8c3247d3f8fa9b8d50450b174151c0330ecda0"
+    },
+    {
+      "bytes": 378016,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/team01.jpg",
+      "referenced": false,
+      "sha256": "3582bb255ad6abf98bda19df151cfcf4c3425bec999b938f8b2c7df622623bae"
+    },
+    {
+      "bytes": 9296,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/team02.jpeg",
+      "referenced": false,
+      "sha256": "1f52c73eabfeedebefeca0dcf2f3bdd6b4af7841cc6ea4355b2311e801aae166"
+    },
+    {
+      "bytes": 9296,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/team03.jpeg",
+      "referenced": false,
+      "sha256": "1f52c73eabfeedebefeca0dcf2f3bdd6b4af7841cc6ea4355b2311e801aae166"
+    },
+    {
+      "bytes": 10811,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/team04.jpeg",
+      "referenced": false,
+      "sha256": "3951f88b0e6291e597809ebcf7cc23d72b3afe8a1c0fad98d66c2be43e6f010f"
+    },
+    {
+      "bytes": 10250,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/team05.jpeg",
+      "referenced": false,
+      "sha256": "49dfdf6b08507e4423800027081403fb2fd67336e3179af7042265ae607bb045"
+    },
+    {
+      "bytes": 34314,
+      "kind": "asset",
+      "mime": "image/webp",
+      "path": "images/teams-1-copyright-400x400.webp",
+      "referenced": false,
+      "sha256": "f6c74256987fc2ab0f617ee61f28de9750523aed05f237d2a53dc19f87998b3a"
+    },
+    {
+      "bytes": 36056,
+      "kind": "asset",
+      "mime": "image/webp",
+      "path": "images/teams-3-copyright-400x400.webp",
+      "referenced": false,
+      "sha256": "6db8935a27b4c81530a757b6bfbf5293c5fbcbf37f7809d638cfc6e864eb0b27"
+    },
+    {
+      "bytes": 173057,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/vector-single-black-pencil-sketch-volleyball-ball-111041125.png",
+      "referenced": false,
+      "sha256": "9d801a605cf5fd0820ce34d773b97f544fc4d0b5df09075ffaedfc3cc99139b7"
+    },
+    {
+      "bytes": 4848,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/vendored/site-logo-lnv.png",
+      "referenced": true,
+      "sha256": "483e92ccce8153bd93a65e165dd908bdeab48ffb42ee8d6cfe210bb3a891f5ca"
+    },
+    {
+      "bytes": 766786,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/volleyball-coach-sketch-drawing-svg-png-dxf-eps-jpeg-chameleon-cuttables-llc-958.png",
+      "referenced": false,
+      "sha256": "82c7495659e191df3afb22d6db235c0f9b6f86e93333caadb3307fb379b3ec3a"
+    },
+    {
+      "bytes": 25927,
+      "kind": "asset",
+      "mime": "image/jpeg",
+      "path": "images/watson-boas_orig.jpg",
+      "referenced": false,
+      "sha256": "8e3130233fe08dbdfa77bfb52ce315dd54fd81ad73817ca4621547de7f4df606"
+    },
+    {
+      "bytes": 53763,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/white_bottom_wave_01.png",
+      "referenced": true,
+      "sha256": "204a6f83060d7a92c1a6ef24679963da562317335a172efb151c851e20826e10"
+    },
+    {
+      "bytes": 50625,
+      "kind": "asset",
+      "mime": "image/png",
+      "path": "images/white_top_wave_01.png",
+      "referenced": true,
+      "sha256": "edf7d23f5f3be904dc172d78b3776fdb8911df6cdd11ecdcf609e2aab8d02dec"
+    }
+  ],
+  "purpose": "independent clone public data + visual assets",
+  "schema": 1
+}
